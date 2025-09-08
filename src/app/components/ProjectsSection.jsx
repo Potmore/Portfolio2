@@ -7,57 +7,57 @@ import { motion, useInView } from "framer-motion";
 const projectsData = [
   {
     id: 1,
-    title: "React Portfolio Website",
-    description: "Project 1 description",
-    image: "/images/projects/1.png",
+    title: "GN Solutions Website",
+    description: "A modern React website providing company information and services for GN Solutions, with direct customer contact features and enhanced online visibility.",
+    image: "/images/projects/gn.png",
     tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    gitUrl: "https://github.com/Potmore",
+    previewUrl: "https://gn-solution-tech.vercel.app/",
   },
   {
     id: 2,
-    title: "Potography Portfolio Website",
-    description: "Project 2 description",
-    image: "/images/projects/2.png",
+    title: "Rescue Lane Towing",
+    description: "Full-featured towing service website with React TypeScript, SEO optimization, responsive design, and dynamic blog pages for enhanced user experience across Kenya.",
+    image: "/images/projects/rescue.png",
     tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    gitUrl: "https://github.com/Potmore",
+    previewUrl: "https://rescuelanetowing.co.ke/",
   },
   {
     id: 3,
-    title: "E-commerce Application",
-    description: "Project 3 description",
-    image: "/images/projects/3.png",
+    title: "Firm Unity Sacco",
+    description: "Interactive Vue.js website with seamless user onboarding, document submission system, and dynamic content management for financial services.",
+    image: "/images/projects/firm.png",
     tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    gitUrl: "https://github.com/Potmore",
+    previewUrl: "https://firmunity.co.ke/",
   },
   {
     id: 4,
-    title: "Food Ordering Application",
-    description: "Project 4 description",
-    image: "/images/projects/4.png",
-    tag: ["All", "Mobile"],
-    gitUrl: "/",
-    previewUrl: "/",
+    title: "AWS Cloud Infrastructure",
+    description: "Designed and implemented fully elastic Apache Web Server solution using VPC, load balancers, auto-scaling, and comprehensive security configurations.",
+    image: "/images/projects/aws.jpg",
+    tag: ["All", "Cloud"],
+    gitUrl: "https://github.com/Potmore",
+    previewUrl: "#",
   },
   {
     id: 5,
-    title: "React Firebase Template",
-    description: "Authentication and CRUD operations",
-    image: "/images/projects/5.png",
-    tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    title: "Smart Applications Integration",
+    description: "Java Spring Boot applications for healthcare claims settlement between hospitals and insurance companies using REST APIs and Swagger documentation.",
+    image: "/images/projects/java.jpeg",
+    tag: ["All", "Backend"],
+    gitUrl: "https://github.com/Potmore",
+    previewUrl: "#",
   },
   {
     id: 6,
-    title: "Full-stack Roadmap",
-    description: "Project 5 description",
-    image: "/images/projects/6.png",
-    tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    title: "Graphic Design Portfolio",
+    description: "Comprehensive brand identity packages, promotional materials, and marketing collateral for small businesses and startups across Kenya.",
+    image: "/images/projects/design.png",
+    tag: ["All", "Design"],
+    gitUrl: "#",
+    previewUrl: "https://drive.google.com/drive/folders/1ivg9Oh0CIpN2QwWnEuLMxXyodenFZPiM?usp=sharing",
   },
 ];
 
@@ -97,8 +97,18 @@ const ProjectsSection = () => {
         />
         <ProjectTag
           onClick={handleTagChange}
-          name="Mobile"
-          isSelected={tag === "Mobile"}
+          name="Cloud"
+          isSelected={tag === "Cloud"}
+        />
+        <ProjectTag
+          onClick={handleTagChange}
+          name="Backend"
+          isSelected={tag === "Backend"}
+        />
+        <ProjectTag
+          onClick={handleTagChange}
+          name="Design"
+          isSelected={tag === "Design"}
         />
       </div>
       <ul ref={ref} className="grid md:grid-cols-3 gap-8 md:gap-12">

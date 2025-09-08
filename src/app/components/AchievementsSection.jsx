@@ -2,31 +2,28 @@
 import React from "react";
 import dynamic from "next/dynamic";
 
-const AnimatedNumbers = dynamic(
-  () => {
-    return import("react-animated-numbers");
-  },
-  { ssr: false }
-);
+// Using react-countup instead (more reliable)
+const CountUp = dynamic(() => import("react-countup"), { ssr: false });
 
 const achievementsList = [
   {
-    metric: "Projects",
-    value: "100",
+    metric: "Projects Completed",
+    value: "6",
     postfix: "+",
   },
   {
-    prefix: "~",
-    metric: "Users",
-    value: "100,000",
+    metric: "Years Experience",
+    value: "2",
+    postfix: "+",
   },
   {
-    metric: "Awards",
-    value: "7",
+    metric: "Technologies Mastered",
+    value: "15",
+    postfix: "+",
   },
   {
-    metric: "Years",
-    value: "5",
+    metric: "Certifications",
+    value: "2",
   },
 ];
 
@@ -42,18 +39,12 @@ const AchievementsSection = () => {
             >
               <h2 className="text-white text-4xl font-bold flex flex-row">
                 {achievement.prefix}
-                <AnimatedNumbers
-                  includeComma
-                  animateToNumber={parseInt(achievement.value)}
-                  locale="en-US"
+                <CountUp
+                  start={0}
+                  end={parseInt(achievement.value)}
+                  duration={2.5}
+                  separator=","
                   className="text-white text-4xl font-bold"
-                  configs={(_, index) => {
-                    return {
-                      mass: 1,
-                      friction: 100,
-                      tensions: 140 * (index + 1),
-                    };
-                  }}
                 />
                 {achievement.postfix}
               </h2>
