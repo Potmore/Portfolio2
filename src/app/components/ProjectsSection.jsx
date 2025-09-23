@@ -20,7 +20,6 @@ const projectsData = [
     description: "Full-featured towing service website with React TypeScript, SEO optimization, responsive design, and dynamic blog pages for enhanced user experience across Kenya.",
     image: "/images/projects/rescue.png",
     tag: ["All", "Web"],
-    gitUrl: "https://github.com/Potmore",
     previewUrl: "https://rescuelanetowing.co.ke/",
   },
   {
